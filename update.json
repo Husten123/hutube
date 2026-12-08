@@ -1,13 +1,14 @@
 {
-  "versionCode": 100,
-  "versionName": "1.0.0",
-  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.0.apk",
-  "sha256": "0a8f10f1df887d6fbe44138af350ecbbbfcfff76e47f31ed9f82d8729c5b0458",
-  "size": 10344364,
+  "versionCode": 103,
+  "versionName": "1.0.3",
+  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.3.apk",
+  "sha256": "de321092a72d45619d583dac9e6e649a07d721d4c6cb591dee6632c288294121",
+  "size": 10377720,
   "notes": [
-    "Erste Version mit Download-Seite",
-    "Nach links wischen löscht Videos aus „Später ansehen“ und eigenen Playlists",
-    "App-Icon in jedem Design wählbar",
-    "Zwei-Finger-Zoom im Vollbild, Shorts ohne Ende"
+    "Selbst-Update: HuTube meldet neue Versionen und installiert sie auf Wunsch",
+    "Anmeldung: Konto vom Handy auswählen, Mailadresse wird vorausgefüllt",
+    "Anmeldung klappt zuverlässiger (Google erkennt das Fenster als Chrome), Passwort-Manager wird angeboten",
+    "Hilfe-Hinweis, wenn Googles Bestätigung nicht ankommt",
+    "Fester HuTube-Schlüssel: Updates funktionieren ab jetzt immer (einmalig alte Version deinstallieren)"
   ]
 }
