@@ -1,14 +1,17 @@
 {
-  "versionCode": 103,
-  "versionName": "1.0.3",
-  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.3.apk",
-  "sha256": "de321092a72d45619d583dac9e6e649a07d721d4c6cb591dee6632c288294121",
-  "size": 10377720,
+  "versionCode": 104,
+  "versionName": "1.0.4",
+  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.4.apk",
+  "sha256": "093695ca35accb295e87a2f96b263f4e1b5f20433216fef62fb5102286f53cc1",
+  "size": 10410488,
   "notes": [
-    "Selbst-Update: HuTube meldet neue Versionen und installiert sie auf Wunsch",
-    "Anmeldung: Konto vom Handy auswählen, Mailadresse wird vorausgefüllt",
-    "Anmeldung klappt zuverlässiger (Google erkennt das Fenster als Chrome), Passwort-Manager wird angeboten",
-    "Hilfe-Hinweis, wenn Googles Bestätigung nicht ankommt",
-    "Fester HuTube-Schlüssel: Updates funktionieren ab jetzt immer (einmalig alte Version deinstallieren)"
+    "Patchnotes: Beim Update siehst du alle Neuerungen seit deiner Version, nach Versionen sortiert",
+    "„Was ist neu“ erscheint einmal nach jedem Update",
+    "Versionsverlauf unter Einstellungen → Updates und auf der Download-Seite",
+    "Menü unten frei anordnen: Einstellungen → Menü unten (ziehen oder Pfeile, mit Vorschau)",
+    "Nochmal auf „Start“ tippen scrollt sanft ganz nach oben",
+    "Minimieren ist jetzt flüssig: das Video gleitet ohne schwarze Lücke und ohne Zurückspringen in den Mini-Player",
+    "Die Startseite hat kein Ende mehr – es werden immer neue Videos nachgeladen",
+    "Neue Standard-Einstellungen für Neuinstallationen: WLAN 1080p, mobil 480p, mobil 2 Minuten vorladen"
   ]
 }

@@ -42,6 +42,10 @@
   h2 { font-size:17px; margin-bottom:10px; }
   ul, ol { padding-left:20px; line-height:1.6; color:var(--ink); }
   li { margin-bottom:4px; }
+  .rel { padding:12px 0; border-top:1px solid var(--line); }
+  .rel:first-of-type { border-top:0; padding-top:0; }
+  .rel h3 { font-size:15px; color:var(--red2); margin-bottom:6px; }
+  .rel h3 small { color:var(--soft); font-weight:400; }
   .soft { color:var(--soft); font-size:14px; line-height:1.5; }
   footer { margin-top:26px; font-size:12px; color:var(--soft); text-align:center; line-height:1.6; }
   a.link { color:var(--red2); }
@@ -69,6 +73,11 @@
   </section>
 
   <section class="card">
+    <h2>Versionsverlauf</h2>
+    <div id="history"><p class="soft">wird geladen …</p></div>
+  </section>
+
+  <section class="card">
     <h2>Installieren</h2>
     <ol>
       <li>Auf dem Handy oben auf <b>APK herunterladen</b> tippen.</li>
@@ -76,7 +85,7 @@
       <li>Auf <b>Installieren</b> bzw. <b>Aktualisieren</b> tippen.</li>
     </ol>
     <p class="soft" style="margin-top:10px"><b>Kommt „App nicht installiert“?</b> Dann ist noch eine ältere HuTube-Version
-      mit anderem Schlüssel drauf. Diese einmal deinstallieren und 1.0.3 neu installieren – danach klappen alle Updates.</p>
+      mit anderem Schlüssel drauf (vor 1.0.3). Diese einmal deinstallieren und neu installieren – danach klappen alle Updates.</p>
     <p class="soft" style="margin-top:10px">Ab Version 1.0.3 meldet sich HuTube selbst, wenn es ein Update gibt – unter
       <i>Dein Hu → Einstellungen → Updates</i> kannst du auch selbst nachsehen.</p>
   </section>
@@ -100,6 +109,20 @@
     ul.innerHTML = '';
     (u.notes || []).forEach(n => { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li); });
   }).catch(() => { document.getElementById('ver').textContent = '–'; });
+
+  // Versionsverlauf aus changelog.json (neueste zuerst)
+  fetch('changelog.json?t=' + Date.now()).then(r => r.json()).then(list => {
+    const box = document.getElementById('history');
+    box.innerHTML = '';
+    list.sort((a, b) => b.versionCode - a.versionCode).forEach(r => {
+      const d = document.createElement('div'); d.className = 'rel';
+      const h = document.createElement('h3'); h.textContent = 'Version ' + r.versionName + ' ';
+      if (r.date) { const sm = document.createElement('small'); sm.textContent = '· ' + r.date; h.appendChild(sm); }
+      const ul = document.createElement('ul');
+      (r.notes || []).forEach(n => { const li = document.createElement('li'); li.textContent = n; ul.appendChild(li); });
+      d.appendChild(h); d.appendChild(ul); box.appendChild(d);
+    });
+  }).catch(() => { document.getElementById('history').innerHTML = '<p class="soft">Verlauf gerade nicht erreichbar.</p>'; });
 </script>
 </body>
 </html>
