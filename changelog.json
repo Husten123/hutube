@@ -1,5 +1,17 @@
 [
   {
+    "versionCode": 105,
+    "versionName": "1.0.5",
+    "date": "16.12.2026",
+    "notes": [
+      "Startseite endet nicht mehr: es werden immer neue Videos nachgeladen, ohne die App neu zu starten",
+      "Unten in der Startseite erscheint ein Ladekreis – klappt es gerade nicht, ein Knopf „Mehr laden“",
+      "Weniger Anfragen an YouTube; bei einer Sperre pausiert das Vorladen automatisch",
+      "Verständliche Meldung auf Deutsch bei einer YouTube-Sperre, mit Tipp zu WLAN, mobilen Daten und VPN",
+      "Ersatz-Player: Bei einer Sperre kannst du das Video mit dem offiziellen YouTube-Player abspielen"
+    ]
+  },
+  {
     "versionCode": 104,
     "versionName": "1.0.4",
     "date": "11.12.2026",

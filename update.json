@@ -1,17 +1,14 @@
 {
-  "versionCode": 104,
-  "versionName": "1.0.4",
-  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.4.apk",
-  "sha256": "093695ca35accb295e87a2f96b263f4e1b5f20433216fef62fb5102286f53cc1",
-  "size": 10410488,
+  "versionCode": 105,
+  "versionName": "1.0.5",
+  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.5.apk",
+  "sha256": "e8d1c4ace6825fdd9bfb7a653f4728af806f4ddbfff001f55cf7276c0796cfe1",
+  "size": 10428526,
   "notes": [
-    "Patchnotes: Beim Update siehst du alle Neuerungen seit deiner Version, nach Versionen sortiert",
-    "„Was ist neu“ erscheint einmal nach jedem Update",
-    "Versionsverlauf unter Einstellungen → Updates und auf der Download-Seite",
-    "Menü unten frei anordnen: Einstellungen → Menü unten (ziehen oder Pfeile, mit Vorschau)",
-    "Nochmal auf „Start“ tippen scrollt sanft ganz nach oben",
-    "Minimieren ist jetzt flüssig: das Video gleitet ohne schwarze Lücke und ohne Zurückspringen in den Mini-Player",
-    "Die Startseite hat kein Ende mehr – es werden immer neue Videos nachgeladen",
-    "Neue Standard-Einstellungen für Neuinstallationen: WLAN 1080p, mobil 480p, mobil 2 Minuten vorladen"
+    "Startseite endet nicht mehr: es werden immer neue Videos nachgeladen, ohne die App neu zu starten",
+    "Unten in der Startseite erscheint ein Ladekreis – klappt es gerade nicht, ein Knopf „Mehr laden“",
+    "Weniger Anfragen an YouTube; bei einer Sperre pausiert das Vorladen automatisch",
+    "Verständliche Meldung auf Deutsch bei einer YouTube-Sperre, mit Tipp zu WLAN, mobilen Daten und VPN",
+    "Ersatz-Player: Bei einer Sperre kannst du das Video mit dem offiziellen YouTube-Player abspielen"
   ]
 }
