@@ -1,14 +1,17 @@
 {
-  "versionCode": 105,
-  "versionName": "1.0.5",
-  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuTube-1.0.5.apk",
-  "sha256": "e8d1c4ace6825fdd9bfb7a653f4728af806f4ddbfff001f55cf7276c0796cfe1",
-  "size": 10428526,
+  "versionCode": 110,
+  "versionName": "1.1.0",
+  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuPlay-1.1.0.apk",
+  "sha256": "ea7753d84129ae6ac91de64e8f5bc472083188c9e7b97420ca5914093bbb5f2b",
+  "size": 9200969,
   "notes": [
-    "Startseite endet nicht mehr: es werden immer neue Videos nachgeladen, ohne die App neu zu starten",
-    "Unten in der Startseite erscheint ein Ladekreis – klappt es gerade nicht, ein Knopf „Mehr laden“",
-    "Weniger Anfragen an YouTube; bei einer Sperre pausiert das Vorladen automatisch",
-    "Verständliche Meldung auf Deutsch bei einer YouTube-Sperre, mit Tipp zu WLAN, mobilen Daten und VPN",
-    "Ersatz-Player: Bei einer Sperre kannst du das Video mit dem offiziellen YouTube-Player abspielen"
+    "Neuer Name: HuTube heißt jetzt HuPlay – mit neuen App-Icons und Logos",
+    "Designs in neuen Farben: Klassisch (Anthrazit & Blau), Retro, Natur und Neon passend zu den neuen Icons",
+    "Nur Klassisch ist fest eingebaut – Retro, Natur und Neon werden bei Bedarf geladen (ca. 0,2 MB)",
+    "Material You und AMOLED entfallen – wer sie genutzt hat, bekommt Klassisch",
+    "TV-Version: HuPlay läuft jetzt auch auf Android TV und Google TV, Anmeldung per Code über das Handy",
+    "Shorts: Zeitleiste zum Vor- und Zurückspulen, Text lässt sich antippen und aufklappen",
+    "SponsorBlock-Abschnitte erscheinen farbig auf der Zeitleiste",
+    "Suche hängt nicht mehr: dauert es zu lange, startet automatisch ein zweiter Versuch"
   ]
 }

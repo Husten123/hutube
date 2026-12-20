@@ -1,6 +1,6 @@
-# HuTube
+# HuPlay
 
-Download-Seite und Update-Quelle für die Android-App **HuTube**.
+Download-Seite und Update-Quelle für die Android-App **HuPlay** (früher HuTube).
 
 - **Download-Seite:** https://husten123.github.io/hutube/
 - **Neueste Version:** steht in [`update.json`](update.json), die APK liegt in [`apk/`](apk/).

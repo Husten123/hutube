@@ -1,5 +1,20 @@
 [
   {
+    "versionCode": 110,
+    "versionName": "1.1.0",
+    "date": "20.12.2026",
+    "notes": [
+      "Neuer Name: HuTube heißt jetzt HuPlay – mit neuen App-Icons und Logos",
+      "Designs in neuen Farben: Klassisch (Anthrazit & Blau), Retro, Natur und Neon passend zu den neuen Icons",
+      "Nur Klassisch ist fest eingebaut – Retro, Natur und Neon werden bei Bedarf geladen (ca. 0,2 MB)",
+      "Material You und AMOLED entfallen – wer sie genutzt hat, bekommt Klassisch",
+      "TV-Version: HuPlay läuft jetzt auch auf Android TV und Google TV, Anmeldung per Code über das Handy",
+      "Shorts: Zeitleiste zum Vor- und Zurückspulen, Text lässt sich antippen und aufklappen",
+      "SponsorBlock-Abschnitte erscheinen farbig auf der Zeitleiste",
+      "Suche hängt nicht mehr: dauert es zu lange, startet automatisch ein zweiter Versuch"
+    ]
+  },
+  {
     "versionCode": 105,
     "versionName": "1.0.5",
     "date": "16.12.2026",
