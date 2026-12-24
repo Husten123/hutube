@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>HuPlay – Fernseher anmelden</title>
+<link rel="icon" href="assets/logo.png">
+<style>
+  :root { --bg:#10171E; --card:#1B242E; --blue:#2F7BFF; --ink:#EDF1F5; --soft:#9AA8B6; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+         background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; padding:24px; }
+  main { width:100%; max-width:420px; background:var(--card); border-radius:22px; padding:28px; text-align:center; }
+  img { width:72px; height:72px; border-radius:18px; }
+  h1 { font-size:24px; margin:14px 0 6px; }
+  h1 span { color:var(--blue); }
+  p { color:var(--soft); margin:8px 0; }
+  a.btn { display:block; margin:22px 0 10px; padding:16px; border-radius:16px; background:var(--blue); color:#fff;
+          font-weight:800; font-size:18px; text-decoration:none; }
+  .err { color:#FF8A8A; }
+  small { color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/logo.png" alt="">
+  <h1>Hu<span>Play</span> auf dem Fernseher</h1>
+  <p id="info">Melde HuPlay auf deinem Fernseher mit deinem Konto an.</p>
+  <a class="btn" id="go" href="#">Mit HuPlay anmelden</a>
+  <small>HuPlay muss auf diesem Handy installiert und angemeldet sein. Handy und Fernseher müssen im selben WLAN sein.</small>
+</main>
+<script>
+  // Adresse und Code stehen hinter dem # und werden nie an den Server geschickt.
+  var q = new URLSearchParams(location.hash.slice(1));
+  var h = q.get('h') || '', c = q.get('c') || '';
+  var go = document.getElementById('go');
+  if (!h || !c) {
+    document.getElementById('info').innerHTML = '<span class="err">Dieser Link ist unvollständig. Bitte den QR-Code am Fernseher neu scannen.</span>';
+    go.style.display = 'none';
+  } else {
+    var params = 'h=' + encodeURIComponent(h) + '&c=' + encodeURIComponent(c);
+    var intent = 'intent://tv-login?' + params + '#Intent;scheme=huplay;package=de.tubespar.app;end';
+    var plain = 'huplay://tv-login?' + params;
+    var isAndroid = /Android/i.test(navigator.userAgent);
+    go.href = isAndroid ? intent : plain;
+    // Direkt versuchen – manche Browser verlangen aber einen Tipp auf den Knopf
+    setTimeout(function () { location.href = go.href; }, 300);
+  }
+</script>
+</body>
+</html>
