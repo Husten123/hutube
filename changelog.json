@@ -1,5 +1,16 @@
 [
   {
+    "versionCode": 111,
+    "versionName": "1.1.1",
+    "date": "24.12.2026",
+    "notes": [
+      "Fernseher: neues Menü links, das beim Draufgehen aufklappt – wie bei HuTube TV",
+      "Fernseher: Startseite in Reihen mit großen Kacheln (Weiterschauen, Empfohlen, Abos, deine Interessen, Musik, Gaming …)",
+      "Fernseher: Anmeldung per QR-Code – mit dem Handy scannen, fertig",
+      "Handy: Quer drehen schaltet den Vollbildmodus ein, hochkant drehen wieder aus"
+    ]
+  },
+  {
     "versionCode": 110,
     "versionName": "1.1.0",
     "date": "20.12.2026",

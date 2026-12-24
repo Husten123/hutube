@@ -1,17 +1,13 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.0",
-  "apk": "https://raw.githubusercontent.com/Husten123/hutube/main/apk/HuPlay-1.1.0.apk",
-  "sha256": "ea7753d84129ae6ac91de64e8f5bc472083188c9e7b97420ca5914093bbb5f2b",
-  "size": 9200969,
+  "versionCode": 111,
+  "versionName": "1.1.1",
+  "apk": "https://github.com/Husten123/hutube/releases/download/v1.1.1/HuPlay-1.1.1.1.apk",
+  "sha256": "67417d89564280cb217117115fb39725b0b1f068da8fc7c146b71149ededae7a",
+  "size": 9266577,
   "notes": [
-    "Neuer Name: HuTube heißt jetzt HuPlay – mit neuen App-Icons und Logos",
-    "Designs in neuen Farben: Klassisch (Anthrazit & Blau), Retro, Natur und Neon passend zu den neuen Icons",
-    "Nur Klassisch ist fest eingebaut – Retro, Natur und Neon werden bei Bedarf geladen (ca. 0,2 MB)",
-    "Material You und AMOLED entfallen – wer sie genutzt hat, bekommt Klassisch",
-    "TV-Version: HuPlay läuft jetzt auch auf Android TV und Google TV, Anmeldung per Code über das Handy",
-    "Shorts: Zeitleiste zum Vor- und Zurückspulen, Text lässt sich antippen und aufklappen",
-    "SponsorBlock-Abschnitte erscheinen farbig auf der Zeitleiste",
-    "Suche hängt nicht mehr: dauert es zu lange, startet automatisch ein zweiter Versuch"
+    "Fernseher: neues Menü links, das beim Draufgehen aufklappt – wie bei HuTube TV",
+    "Fernseher: Startseite in Reihen mit großen Kacheln (Weiterschauen, Empfohlen, Abos, deine Interessen, Musik, Gaming …)",
+    "Fernseher: Anmeldung per QR-Code – mit dem Handy scannen, fertig",
+    "Handy: Quer drehen schaltet den Vollbildmodus ein, hochkant drehen wieder aus"
   ]
 }
